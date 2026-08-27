@@ -1,0 +1,18 @@
+# Secrets — belt and suspenders; the real rule is they never get written here at all
+.env
+*.env
+*secret*
+*credential*
+*.key
+
+# Copyrighted source material for reference skills (see context/books/README.md).
+# Keep book/course texts out of any repo you might ever make public.
+context/books/**
+!context/books/README.md
+context/courses/**
+
+# OS noise
+.DS_Store
+.idea/
+.claude/settings.local.json
+.playwright-mcp/
